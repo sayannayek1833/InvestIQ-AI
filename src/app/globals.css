@@ -1,0 +1,56 @@
+@import "tailwindcss";
+
+:root {
+  --background: #FFFFFF;
+  --secondary-background: #F5F5F7;
+  --primary-text: #1D1D1F;
+  --secondary-text: #6E6E73;
+  --primary-button: #0071E3;
+  --button-hover: #0066CC;
+  --border-color: #E5E5EA;
+  --color-success: #34C759;
+  --color-warning: #FF9F0A;
+  --color-danger: #FF3B30;
+}
+
+[data-theme="dark"] {
+  --background: #000000;
+  --secondary-background: #1C1C1E;
+  --primary-text: #F5F5F7;
+  --secondary-text: #86868B;
+  --primary-button: #0A84FF;
+  --button-hover: #0066CC;
+  --border-color: #38383A;
+  --color-success: #30D158;
+  --color-warning: #FF9F0A;
+  --color-danger: #FF453A;
+}
+
+body {
+  background-color: var(--background);
+  color: var(--primary-text);
+  font-family: -apple-system, BlinkMacSystemFont, "SF Pro Display", "SF Pro Text", "Inter", sans-serif;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
+
+/* Apple Card Aesthetic Primitives */
+.apple-card {
+  background-color: #FFFFFF;
+  border: 1px solid #E5E5EA;
+  border-radius: 20px;
+  box-shadow: 0 4px 20px rgba(0, 0, 0, 0.02);
+  transition: all 0.2s cubic-bezier(0.16, 1, 0.3, 1);
+}
+
+.apple-card-hover:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 12px 32px rgba(0, 0, 0, 0.05);
+}
+
+/* Glass navigation blur */
+.apple-nav-blur {
+  background-color: rgba(255, 255, 255, 0.8);
+  backdrop-filter: blur(20px);
+  -webkit-backdrop-filter: blur(20px);
+}
